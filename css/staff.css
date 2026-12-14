@@ -1,0 +1,673 @@
+/***1.css premenne a reset***/
+:root{
+    --text-body:#475569;
+    --bg-page:#ffffff;
+    --gold: #ffd700;
+    --dark-blue: #0b0e1a;
+    --dark-blue-2: #151a2c;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: var(--dark-blue);
+    color:var(--text-body);
+    line-height: 1.6;
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto ;
+    padding: 0 20px;
+}
+
+/*** Navbar ***/
+
+.nav-container{
+    max-width: 1400px;
+    margin: 0 auto ;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar{
+    background-color: var(--dark-blue);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--gold);
+    height: auto;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logo{
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+.logo-container a img{
+    width: 3.5rem;
+    height: 100%;
+}
+
+.logo span{
+    color: var(--gold);
+}
+
+
+.links{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.links a{
+    text-decoration: none;
+    color: var(--bg-page);
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: color 0.2s;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.links a:hover{
+    color: var(--gold)
+}
+
+/* Nazov stranky */
+
+.title {
+    background: linear-gradient(rgba(11, 14, 26, 0.8), rgba(11, 14, 26, 0.8)), 
+    url('../img/bg.jpg') no-repeat center center;
+    background-size: cover;
+    padding-top: 88px;
+    padding-bottom: 88px;
+    border-bottom: 3px solid var(--gold);
+    margin-bottom: 88px;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.title-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+}
+
+.h1-1{
+    color: var(--gold);
+    font-size: 4rem;
+    text-shadow: 0px 0px 10px var(--gold);
+}
+
+.h1-1 span{
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffffff;
+}
+
+/* team */
+
+.team-body{
+    margin-bottom: 88px;
+    background-color: var(--dark-blue);
+
+}
+
+
+/* Vedeni */
+
+.team-title h2{
+    margin-bottom: 44px;
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.team-vedeni{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10rem;
+    margin-bottom: 88px;
+    flex-wrap: wrap;
+}
+
+.team-vedeni-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 75px;
+    border-radius: 15px;
+    border: 4px solid var(--gold);
+    box-shadow: 0px 0px 10px var(--gold);
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+}
+
+.team-vedeni-content:hover{
+    transform: scale(1.05)
+}
+
+.team-vedeni-content p{
+    background-color: var(--gold);
+    color: var(--dark-blue-2);
+    width: 150px;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.team-vedeni-content h3{
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.team-vedeni-content img{
+    width: 120px;
+    height: 100%;
+    border: 3px solid var(--gold);
+    box-shadow: 0px 0px 10px var(--gold);
+    border-radius: 50%;
+}
+
+/* management */
+
+.team-management{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10rem;
+    flex-wrap: wrap;
+}
+
+.team-management-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 75px;
+    border-radius: 15px;
+    border: 4px solid #00ff00;
+    box-shadow: 0px 0px 10px #00ff00;
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+}
+
+.team-management-content:hover{
+    transform: scale(1.05)
+}
+
+.team-management-content p{
+    background-color: #00ff00;
+    color: var(--dark-blue-2);
+    width: 150px;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.team-management-content h3{
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.team-management-content img{
+    width: 120px;
+    height: 100%;
+    border: 3px solid #00ff00;
+    box-shadow: 0px 0px 10px #00ff00;
+    border-radius: 50%;
+}
+
+.team-staff-container{
+    background-color: var(--dark-blue-2);
+    padding: 50px 50px 80px;
+    padding-bottom: 150px;
+    padding-top: 50px;
+    border-radius: 15px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.9);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 88px;
+    border-left: 10px solid var(--gold);
+}
+
+/* Head Staff */
+
+.team-staff-head{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10rem;
+    margin-bottom: 88px;
+    flex-wrap: wrap;
+}
+
+.team-staff-head-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 75px;
+    border-radius: 15px;
+    border: 4px solid #ff0000;
+    box-shadow: 0px 0px 10px #ff0000;
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+}
+
+.team-staff-head-content:nth-child(3){
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 75px;
+    border-radius: 15px;
+    border: 4px solid #ae00ff;
+    box-shadow: 0px 0px 10px #ae00ff;
+    transition: transform 0.2s;
+}
+
+.team-staff-head-content:hover{
+    transform: scale(1.05)
+}
+
+.team-staff-head-content p{
+    background-color: #ff0000;
+    color: var(--dark-blue);
+    width: 150px;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.team-staff-head-content:nth-child(3) p{
+    background-color: #ae00ff;
+    color: var(--dark-blue);
+    width: 150px;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.team-staff-head-content h3{
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+
+.team-staff-head-content img{
+    width: 120px;
+    height: 100%;
+    border: 3px solid #ff0000;
+    box-shadow: 0px 0px 10px #ff0000;
+    border-radius: 50%;
+}
+
+.team-staff-head-content:nth-child(3) img{
+    width: 120px;
+    height: 100%;
+    border: 3px solid #ae00ff;
+    box-shadow: 0px 0px 10px #ae00ff;
+    border-radius: 50%;
+}
+
+/* Staff */
+
+.team-staff{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10rem;
+    margin-bottom: 88px;
+    flex-wrap: wrap;
+}
+
+.team-staff-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 75px;
+    border-radius: 15px;
+    border: 4px solid #b67327;
+    box-shadow: 0px 0px 10px #b67327;
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+}
+
+.team-staff-content:hover{
+    transform: scale(1.05)
+}
+
+.team-staff-content p{
+    background-color: #b67327;
+    color: var(--dark-blue);
+    width: 150px;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.team-staff-content h3{
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.team-staff-content img{
+    width: 120px;
+    height: 100%;
+    border: 3px solid #b67327;
+    box-shadow: 0px 0px 10px #b67327;
+    border-radius: 50%;
+}
+
+/* Trial Staff */
+
+.team-staff-trial{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10rem;
+}
+
+.team-staff-trial-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 75px;
+    border-radius: 15px;
+    border: 4px solid #00ffff;
+    box-shadow: 0px 0px 10px #00ffff;
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+}
+
+.team-staff-trial-content:hover{
+    transform: scale(1.05)
+}
+
+.team-staff-trial-content p{
+    background-color: #00ffff;
+    color: var(--dark-blue);
+    width: 150px;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.team-staff-trial-content h3{
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.team-staff-trial-content img{
+    width: 120px;
+    height: 100%;
+    border: 3px solid #00ffff;
+    box-shadow: 0px 0px 10px #00ffff;
+    border-radius: 50%;
+}
+
+/* Footer */
+
+.footer{
+    background-color: var(--dark-blue);
+    padding: 30px 20px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    border-top: 3px solid var(--gold);
+    flex-wrap: wrap;
+}
+
+
+/* ===== Responzivita pre tablet a mobily (pridané) ===== */
+
+/* Obrázky vždy kruhové, nikdy deformované */
+.team-vedeni-content img,
+.team-management-content img,
+.team-staff-head-content img,
+.team-staff-content img,
+.team-staff-trial-content img {
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* Trial staff musí zalamovať riadky ako ostatné */
+.team-staff-trial {
+    flex-wrap: wrap;
+}
+
+/* Hamburger tlačidlo - na desktope skryté */
+.menu-toggle{
+    display: none;
+    background: none;
+    border: 2px solid var(--gold);
+    border-radius: 10px;
+    color: var(--gold);
+    font-size: 1.5rem;
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-toggle:hover{
+    background-color: var(--gold);
+    color: var(--dark-blue);
+}
+
+/* Všetky skupiny kariet sa zalamujú */
+.team-vedeni,
+.team-management,
+.team-staff-head,
+.team-staff,
+.team-staff-trial{
+    flex-wrap: wrap;
+}
+
+/* ===== Responzivita ===== */
+
+@media (max-width: 1100px){
+
+    .team-vedeni,
+    .team-management,
+    .team-staff-head,
+    .team-staff,
+    .team-staff-trial{
+        gap: 40px;
+    }
+
+    .team-vedeni-content,
+    .team-management-content,
+    .team-staff-head-content,
+    .team-staff-content,
+    .team-staff-trial-content{
+        padding: 35px 45px;
+    }
+
+    .team-staff-head-content:nth-child(3){
+        padding: 35px 45px;
+    }
+}
+
+@media (max-width: 900px){
+
+    /* Navbar */
+    .nav-container{
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle{
+        display: block;
+    }
+
+    .links{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding-top: 10px;
+    }
+
+    .links.open{
+        display: flex;
+    }
+
+    .links a{
+        padding: 14px 0;
+        font-size: 1rem;
+        border-top: 1px solid rgba(255, 215, 0, 0.25);
+    }
+
+    /* Nadpis stránky */
+    .title{
+        padding-top: 50px;
+        padding-bottom: 50px;
+        margin-bottom: 40px;
+    }
+
+    .h1-1{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    /* Telo tímu */
+    .team-body{
+        margin-bottom: 40px;
+    }
+
+    .team-title h2{
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    .team-staff-container{
+        padding: 30px 20px 50px;
+        margin-bottom: 40px;
+        border-left-width: 6px;
+    }
+
+    .team-vedeni,
+    .team-staff-head,
+    .team-staff{
+        margin-bottom: 40px;
+    }
+
+    .team-vedeni,
+    .team-management,
+    .team-staff-head,
+    .team-staff,
+    .team-staff-trial{
+        gap: 25px;
+    }
+}
+
+@media (max-width: 500px){
+
+    .nav-container{
+        padding: 8px 12px;
+    }
+
+    .logo{
+        font-size: 1.2rem;
+    }
+
+    .logo-container a img{
+        width: 2.8rem;
+    }
+
+    .title{
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .h1-1{
+        font-size: 2rem;
+    }
+
+    .team-title h2{
+        font-size: 1.4rem;
+    }
+
+    .team-staff-container{
+        padding: 25px 12px 40px;
+    }
+
+    /* Karty na celú šírku, pod sebou */
+    .team-vedeni-content,
+    .team-management-content,
+    .team-staff-head-content,
+    .team-staff-head-content:nth-child(3),
+    .team-staff-content,
+    .team-staff-trial-content{
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .team-vedeni-content h3,
+    .team-management-content h3,
+    .team-staff-head-content h3,
+    .team-staff-content h3,
+    .team-staff-trial-content h3{
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .team-vedeni-content p,
+    .team-management-content p,
+    .team-staff-head-content p,
+    .team-staff-content p,
+    .team-staff-trial-content p{
+        margin-bottom: 15px;
+    }
+
+    .footer{
+        padding: 20px 12px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+}

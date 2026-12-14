@@ -1,0 +1,383 @@
+/***1.css premenne a reset***/
+:root{
+    --text-body:#475569;
+    --bg-page:#ffffff;
+    --gold: #ffd700;
+    --dark-blue: #0b0e1a;
+    --dark-blue-2: #151a2c;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: var(--dark-blue);
+    color:var(--text-body);
+    line-height: 1.6;
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto ;
+    padding: 0 20px;
+}
+
+/*** Navbar ***/
+
+.nav-container{
+    max-width: 1400px;
+    margin: 0 auto ;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar{
+    background-color: var(--dark-blue);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--gold);
+    height: auto;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logo{
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+.logo-container a img{
+    width: 3.5rem;
+    height: 100%;
+}
+
+.logo span{
+    color: var(--gold);
+}
+
+
+.links{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.links a{
+    text-decoration: none;
+    color: var(--bg-page);
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: color 0.2s;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.links a:hover{
+    color: var(--gold)
+}
+
+/* Nazov stranky */
+
+.title {
+    background: linear-gradient(rgba(11, 14, 26, 0.8), rgba(11, 14, 26, 0.8)), 
+    url('../img/bg.jpg') no-repeat center center;
+    background-size: cover;
+    padding-top: 88px;
+    padding-bottom: 88px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.title-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+}
+
+.h1-1{
+    color: var(--gold);
+    font-size: 4rem;
+    text-shadow: 0px 0px 10px var(--gold);
+}
+
+/* pravidla */
+
+.rules{
+    padding: 88px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    background-color: var(--dark-blue);
+}
+
+.rules-lead{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+    background-color: var(--dark-blue-2);
+    border-radius: 15px;
+    overflow-wrap: anywhere;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.9);
+    border-left: 10px solid var(--gold);
+}
+
+.rules-content a {
+    display: inline;
+    color: #ffffff;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+.rules-head h2{
+    text-align: center;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.rules-content ol {
+    list-style: none;
+    counter-reset: item;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rules-content ol li {
+    counter-increment: item;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.rules-content ol li::before {
+    content: counter(item);
+    background-color: var(--gold);
+    color: var(--dark-blue);
+    min-width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;;
+    margin-right: 10px;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.rules-content ul {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rules-content ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.rules-content ul li::before {
+    content: "-";
+    color: var(--dark-blue);
+    background-color: var(--gold);
+    min-width: 25px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+/* footer */
+
+.footer{
+    background-color: var(--dark-blue);
+    padding: 30px 20px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    border-top: 3px solid var(--gold);
+    flex-wrap: wrap;
+}
+
+/* Hamburger tlačidlo - na desktope skryté */
+.menu-toggle{
+    display: none;
+    background: none;
+    border: 2px solid var(--gold);
+    border-radius: 10px;
+    color: var(--gold);
+    font-size: 1.5rem;
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-toggle:hover{
+    background-color: var(--gold);
+    color: var(--dark-blue);
+}
+
+/* ===== Responzivita ===== */
+
+@media (max-width: 1100px){
+    .rules{
+        gap: 40px;
+    }
+
+    .rules-lead{
+        padding: 35px;
+    }
+}
+
+@media (max-width: 900px){
+
+    /* Navbar */
+    .nav-container{
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle{
+        display: block;
+    }
+
+    .links{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding-top: 10px;
+    }
+
+    .links.open{
+        display: flex;
+    }
+
+    .links a{
+        padding: 14px 0;
+        font-size: 1rem;
+        border-top: 1px solid rgba(255, 215, 0, 0.25);
+    }
+
+    /* Nadpis stránky */
+    .title{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .h1-1{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    /* Pravidlá */
+    .rules{
+        padding: 40px 15px;
+        gap: 30px;
+    }
+
+    .rules-lead{
+        padding: 25px 20px;
+        border-left-width: 6px;
+    }
+
+    .rules-head h2{
+        font-size: 1.6rem;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 500px){
+
+    .nav-container{
+        padding: 8px 12px;
+    }
+
+    .logo{
+        font-size: 1.2rem;
+    }
+
+    .logo-container a img{
+        width: 2.8rem;
+    }
+
+    .title{
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .h1-1{
+        font-size: 2rem;
+    }
+
+    .rules{
+        padding: 30px 10px;
+        gap: 25px;
+    }
+
+    .rules-lead{
+        padding: 20px 15px;
+    }
+
+    .rules-head h2{
+        font-size: 1.3rem;
+    }
+
+    .rules-content ol li,
+    .rules-content ul li{
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .rules-content ol li::before,
+    .rules-content ul li::before{
+        min-width: 22px;
+        width: 22px;
+        height: 22px;
+        font-size: 12px;
+    }
+
+    .footer{
+        padding: 20px 12px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+}

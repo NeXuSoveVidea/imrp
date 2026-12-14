@@ -1,0 +1,1220 @@
+/***1.css premenne a reset***/
+:root{
+    --text-body:#475569;
+    --bg-page:#ffffff;
+    --gold: #ffd700;
+    --dark-blue: #0b0e1a;
+    --dark-blue-2: #151a2c;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: var(--dark-blue);
+    color:var(--text-body);
+    line-height: 1.6;
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto ;
+    padding: 0 20px;
+}
+
+/*** Navbar ***/
+
+.nav-container{
+    max-width: 1400px;
+    margin: 0 auto ;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar{
+    background-color: var(--dark-blue);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--gold);
+    height: auto;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logo{
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+.logo-container a img{
+    width: 3.5rem;
+    height: 100%;
+}
+
+.logo span{
+    color: var(--gold);
+}
+
+
+.links{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.links a{
+    text-decoration: none;
+    color: var(--bg-page);
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: color 0.2s;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.links a:hover{
+    color: var(--gold)
+}
+
+/* Nazov stranky */
+
+.title {
+    background: linear-gradient(rgba(11, 14, 26, 0.8), rgba(11, 14, 26, 0.8)), 
+    url('../img/bg.jpg') no-repeat center center;
+    background-size: cover;
+    padding-top: 88px;
+    padding-bottom: 88px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 88px;
+    flex-wrap: wrap;
+}
+
+.title-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    padding-bottom: 88px;
+}
+
+h1{
+    font-size: 4rem;
+    font-weight: 700;
+    text-shadow: 0px 0px 10px #ffffff;
+    color: var(--bg-page)
+}
+
+.h1-1{
+    color: var(--gold);
+    font-size: 4rem;
+    text-shadow: 0px 0px 10px var(--gold);
+}
+
+a{
+    text-decoration: none;
+}
+.server-status {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    gap: 10px;
+    color: white;
+    font-weight: 700;
+    border-width: 200px;
+    flex-wrap: wrap;
+    border: 4px solid var(--gold);
+    border-radius: 15px;
+    transition: transform 0.2s;
+    box-shadow: 0px 0px 10px var(--gold);
+    background-color: rgba(0, 0, 0, 0.4)
+}
+
+.server-status:hover{
+    transform: scale(1.05);
+}
+
+
+.player-count {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 2.4rem;
+    font-weight: 800;
+}
+
+#players {
+    color: var(--gold);
+}
+
+/* Join */
+
+.join-server{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 88px;
+}
+
+.join-button{
+    margin-bottom: 20px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.join-button a{
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    color: var(--dark-blue);
+    background-color: var(--gold);
+    padding: 10px 50px;
+    font-weight: 600;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0px 0px 10px var(--gold);
+}
+
+.join-button:hover{
+    transform: scale(1.1);
+}
+
+.join-text p{
+    font-size: 16px;
+    color: #ffffff;
+}
+
+/* Socialne siete */
+
+.socials-bar{
+    display: flex;
+    margin-top: 10px;
+}
+
+.socials { 
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.socials a{
+    text-decoration: none;
+    color: var(--bg-page);
+    font-size: 5rem;
+    transition: color 0.2s, transform 0.2s;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100px;
+    border-radius: 10px;
+    transform: scale(0.8);
+    
+}
+
+.socials a:hover{
+    transform: scale(1.2);
+}
+
+.socials a:nth-child(1):hover{
+    color: #ff0000;
+}
+
+.socials a:nth-child(2):hover{
+    color: #008cff;
+}
+
+.socials a:nth-child(3):hover{
+    color: #d400ff;
+}
+
+/* Proc hrat na Imperialu */
+
+
+.about{
+    padding-top: 88px;
+    padding-bottom: 88px;
+    border-bottom: 3px solid var(--gold);
+    background-color: var(--dark-blue-2);
+    z-index: 11;
+}
+
+
+.about-lead h2{
+    margin-bottom: 44px;
+    font-size: 3rem;
+    color: #ffffff;
+    text-align: center;
+}
+
+.about-lead h2 span{
+    color: var(--gold);
+}
+
+.card-link{
+    text-decoration: none;
+}
+
+.card-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1 1 280px;
+    max-width: 320px;
+    position: relative;
+    border: 4px solid var(--gold);
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px var(--gold);
+    padding: 20px;
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+}
+
+.card:hover{
+    transform: scale(1.05)
+}
+
+.card-icon{
+    color: #ffffff;
+    font-size: 3rem;
+    margin: 10px 0;
+}
+
+.card h3{
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.card p{
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Features */
+
+.features{
+    padding-top: 88px;
+    padding-bottom: 88px;
+    background-color: var(--dark-blue);
+    z-index: 10;
+}
+
+.features-background{
+    background-color: var(--dark-blue-2);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.9);
+    position: relative;
+    z-index: 1;
+}
+
+.features-lead{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.features-button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.features-button h2{
+    font-size: 3rem;
+    color: var(--gold);
+    text-align: center;
+}
+
+.features-button p{
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.features-button a{
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    color: var(--dark-blue);
+    background-color: var(--gold);
+    padding: 10px 50px;
+    font-weight: 600;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0px 0px 10px var(--gold);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.features-button a:hover{
+    transform: scale(1.1);
+    background-color: #ffffff;
+}
+
+.features-container, .features-container-second{
+    gap: 50px;
+    padding: 50px 0;
+}
+
+.features-container{
+    display: flex;
+    align-items: center;
+}
+
+.features-img{
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.88);
+    transition: transform 0.2s;
+}
+
+.features-img:hover img{
+    transform: scale(1.06);
+}
+
+.features-text, .features-img{
+    flex: 1;
+    flex-wrap: wrap;
+    margin: 0 30px;
+}
+
+.features-img img{
+    width: 100%;
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.features-text{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: start;
+}
+
+.features-container-second{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.features-container-second .features-text{
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+    text-align: end;
+}
+
+.features-text h3{
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.features-text p{
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+/* Stats */
+
+.stats{
+    background-color: var(--gold);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.9);
+    margin-bottom: 88px;
+    padding: 50px;
+}
+
+.stats-lead{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap: 150px;
+    flex-wrap: wrap;
+}
+
+.stats-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 100%;
+}
+
+.stats-content:nth-child(2){
+    border-left: 4px solid #ffffff;
+    border-right: 4px solid #ffffff;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+.stats-content h2{
+    font-size: 100px;
+    text-align: center;
+    color: white;
+    stroke-width: 4px;
+    -webkit-text-stroke: 3px #000000;
+}
+
+.stats-content p{
+    color: var(--dark-blue);
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.stats-content h3{
+    font-size: 35px;
+    text-align: center;
+    color: var(--dark-blue-2);
+}
+
+/* VIP */
+
+.vip-title h2{
+    font-size: 3rem;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 88px;
+}
+
+.vip-title h2 span{
+    color: var(--gold);
+}
+
+.vip-card{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-bottom: 88px;
+}
+
+.vip-content{
+    max-width: 320px;
+    border-radius: 15px;
+    transition: transform 0.2s;
+    background-color: var(--dark-blue);
+    width: 20rem;
+    height: 30rem;
+}
+
+.vip-head{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex: 1 1 280px;
+    border-bottom: 1px solid var(--dark-blue-2);
+    margin-top: 50px;
+}
+
+.vip-list{
+    padding-top: 20px;
+    list-style: none;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+
+.vip-list li{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.vip-list li i{
+    width: 10px;
+}
+
+.vip-buy{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: first baseline;
+    justify-content: space-around;
+    padding-bottom: 50px;
+}
+
+.vip-price{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.vip-price h4{
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.vip-price p{
+    color: #bebebe;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.vip-content .vip-buy a:hover{
+    transform: scale(1.1);
+}
+
+.vip-content .vip-buy a{
+    transition: transform 0.2s;
+}
+
+.vip-content:nth-child(1){
+    box-shadow: 0px 0px 10px #a52a2a;
+    border: 4px solid #a52a2a;
+}
+
+.vip-content:nth-child(1) h3{
+    font-size: 25px;
+    color: #a52a2a;
+}
+
+.vip-content:nth-child(1) .vip-icon{
+    color: #a52a2a;
+    font-size: 50px;
+}
+
+.vip-content:nth-child(2){
+    box-shadow: 0px 0px 10px #00ffff;
+    border: 4px solid #00ffff;
+    transform: scale(1.05);
+}
+
+.vip-content:nth-child(2) h3{
+    font-size: 25px;
+    color: #00ffff;
+}
+
+.vip-content:nth-child(2) .vip-icon{
+    color: #00ffff;
+    font-size: 50px;
+}
+
+.vip-content:nth-child(3){
+    box-shadow: 0px 0px 10px #ffd700;
+    border: 4px solid #ffd700;
+}
+
+.vip-content:nth-child(3) h3{
+    font-size: 25px;
+    color: #ffd700;
+}
+
+.vip-content:nth-child(3) .vip-icon{
+    color: #ffd700;
+    font-size: 50px;
+}
+
+/*
+
+.vip-content:nth-child(1) .vip-buy a{
+    width: 150px;
+    background-color: #a52a2a;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0px 0px 10px #a52a2a;
+} 
+
+.vip-content:nth-child(2) .vip-buy a{
+    width: 150px;
+    background-color: #00ffff;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    color: var(--dark-blue);
+    font-weight: 600;
+    box-shadow: 0px 0px 10px #00ffff;
+} 
+
+.vip-content:nth-child(3) .vip-buy a{
+    width: 150px;
+    background-color: #ffd700;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    color: var(--dark-blue);
+    font-weight: 600;
+    box-shadow: 0px 0px 10px #ffd700;
+} 
+*/
+
+/* footer */
+
+.footer{
+    background-color: var(--dark-blue);
+    padding: 30px 20px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    border-top: 3px solid var(--gold);
+    flex-wrap: wrap;
+}
+
+
+
+/* ===== Responzivita (pridané) ===== */
+
+/* Odkaz-karta nesmie pretiecť */
+.card-link {
+    display: block;
+    max-width: 320px;
+    flex: 1 1 280px;
+}
+
+.card-link .card {
+    max-width: 100%;
+}
+
+/* =====================================================
+   RESPONZIVITA – pridaj na ÚPLNÝ KONIEC index.css
+   ===================================================== */
+
+/* Základné opravy */
+img{
+    max-width:100%;
+}
+
+.features-img img{
+    display:block;
+}
+
+.features-text,
+.features-img{
+    min-width:0;
+}
+
+h1,
+.h1-1{
+    font-size:clamp(2rem, 8vw, 4rem);
+    text-align:center;
+}
+
+.player-count{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card-link{
+    display:block;
+    flex:1 1 280px;
+    max-width:320px;
+}
+
+.card-link .card{
+    max-width:100%;
+    height:100%;
+}
+
+/* Hamburger – na desktope skrytý */
+.menu-toggle{
+    display:none;
+    background:none;
+    border:2px solid var(--gold);
+    border-radius:10px;
+    color:var(--gold);
+    font-size:1.5rem;
+    width:48px;
+    height:48px;
+    cursor:pointer;
+    transition:background-color 0.2s, color 0.2s;
+}
+
+.menu-toggle:hover{
+    background-color:var(--gold);
+    color:var(--dark-blue);
+}
+
+/* ---------- Tablet (≤ 1100px) ---------- */
+@media (max-width:1100px){
+
+    .join-server{
+        margin-bottom:20px;
+    }
+
+    .socials{
+        gap:60px;
+    }
+
+    .features-background{
+        background-color:transparent;
+        box-shadow:none;
+    }
+
+    .features-container,
+    .features-container-second{
+        gap:30px;
+        margin-left:20px;
+        margin-right:20px;
+        padding:40px 20px;
+        background-color:var(--dark-blue-2);
+        border-radius:15px;
+        box-shadow:0 15px 25px rgba(0,0,0,0.9);
+    }
+
+    .features-text,
+    .features-img{
+        margin:0 15px;
+    }
+}
+
+/* ---------- Mobil / malý tablet (≤ 900px) ---------- */
+@media (max-width:900px){
+
+    /* Navbar s hamburgerom */
+    .nav-container{
+        flex-wrap:wrap;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .links{
+        display:none;
+        flex-direction:column;
+        width:100%;
+        gap:0;
+        padding-top:10px;
+    }
+
+    .links.open{
+        display:flex;
+    }
+
+    .links a{
+        padding:14px 0;
+        font-size:1rem;
+        border-top:1px solid rgba(255,215,0,0.25);
+    }
+
+    /* Hero */
+    .title{
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .main,
+    .title-title{
+        padding-bottom:40px;
+    }
+
+    .server-status{
+        padding:20px;
+    }
+
+    .player-count{
+        font-size:1.6rem;
+    }
+
+    .join-text p{
+        text-align:center;
+        padding:0 15px;
+    }
+
+    .socials{
+        gap:30px;
+    }
+
+    .socials a{
+        width:80px;
+        height:80px;
+        font-size:3.5rem;
+    }
+
+    /* About */
+    .about{
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .about-lead h2{
+        font-size:2rem;
+        margin-bottom:30px;
+    }
+
+    .card-grid{
+        gap:30px;
+    }
+
+    /* Features – obrázok pod textom */
+    .features{
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+
+    .features-lead{
+        gap:40px;
+    }
+
+    .features-button h2{
+        font-size:2rem;
+    }
+
+    .features-container,
+    .features-container-second{
+        flex-direction:column;
+        gap:25px;
+        padding:30px 20px;
+    }
+
+    .features-text,
+    .features-container-second .features-text{
+        align-items:center;
+        text-align:center;
+        margin:0;
+    }
+
+    .features-img{
+        width:100%;
+        margin:0;
+    }
+}
+
+/* ---------- Telefón (≤ 500px) ---------- */
+@media (max-width:500px){
+
+    .container{
+        padding:0 12px;
+    }
+
+    .nav-container{
+        padding:8px 12px;
+    }
+
+    .logo{
+        font-size:1.2rem;
+    }
+
+    .logo-container a img{
+        width:2.8rem;
+    }
+
+    /* Hero */
+    .title{
+        padding-top:35px;
+        padding-bottom:35px;
+    }
+
+    .main,
+    .title-title{
+        padding-bottom:25px;
+    }
+
+    .server-status{
+        padding:15px 20px;
+        font-size:14px;
+    }
+
+    .player-count{
+        font-size:1.3rem;
+    }
+
+    .join-button a{
+        font-size:18px;
+        padding:10px 35px;
+    }
+
+    .join-text p{
+        font-size:14px;
+    }
+
+    .socials{
+        gap:10px;
+        padding:8px 10px;
+    }
+
+    .socials a{
+        width:60px;
+        height:60px;
+        font-size:2.5rem;
+    }
+
+    /* About */
+    .about{
+        padding-top:35px;
+        padding-bottom:35px;
+    }
+
+    .about-lead h2{
+        font-size:1.5rem;
+        margin-bottom:25px;
+    }
+
+    .card-grid{
+        gap:20px;
+    }
+
+    .card,
+    .card-link{
+        flex:1 1 100%;
+        max-width:100%;
+    }
+
+    .card h3{
+        font-size:20px;
+    }
+
+    .card p{
+        font-size:14px;
+    }
+
+    /* Features */
+    .features{
+        padding-top:30px;
+        padding-bottom:30px;
+    }
+
+    .features-lead{
+        gap:25px;
+    }
+
+    .features-button h2{
+        font-size:1.5rem;
+    }
+
+    .features-container,
+    .features-container-second{
+        margin-left:12px;
+        margin-right:12px;
+        padding:20px 15px;
+    }
+
+    .features-text h3{
+        font-size:20px;
+    }
+
+    .features-text p{
+        font-size:14px;
+    }
+
+    /* Footer */
+    .footer{
+        padding:20px 12px;
+        font-size:0.8rem;
+        text-align:center;
+    }
+}
+
+/* ===== Responzivita: Stats ===== */
+
+/* Plynule sa meniace písma */
+.stats-content h2{
+    font-size:clamp(3rem, 12vw, 100px);
+    -webkit-text-stroke:clamp(1.5px, 0.4vw, 3px) #000000;
+}
+
+.stats-content p{
+    font-size:clamp(1.5rem, 6vw, 50px);
+}
+
+.stats-content h3{
+    font-size:clamp(1.1rem, 4vw, 35px);
+}
+
+/* ---------- Tablet (≤ 1400px) ---------- */
+@media (max-width:1400px){
+    .stats-lead{
+        gap:60px;
+    }
+
+    .stats-content:nth-child(2){
+        padding-left:80px;
+        padding-right:80px;
+    }
+}
+
+/* ---------- Tablet (≤ 1100px) ---------- */
+@media (max-width:1100px){
+    .stats{
+        padding:40px 20px;
+        margin-bottom:40px;
+    }
+
+    .stats-lead{
+        gap:30px;
+    }
+
+    .stats-content{
+        width:auto;
+    }
+
+    .stats-content:nth-child(2){
+        padding-left:40px;
+        padding-right:40px;
+    }
+}
+
+/* ---------- Mobil (≤ 900px): štatistiky pod sebou ---------- */
+@media (max-width:900px){
+    .stats-lead{
+        flex-direction:column;
+        gap:25px;
+    }
+
+    .stats-content,
+    .stats-content:nth-child(2){
+        width:100%;
+    }
+
+    /* Zvislé čiary sa zmenia na vodorovné */
+    .stats-content:nth-child(2){
+        border-left:none;
+        border-right:none;
+        border-top:4px solid #ffffff;
+        border-bottom:4px solid #ffffff;
+        padding:25px 0;
+    }
+}
+
+/* ---------- Telefón (≤ 500px) ---------- */
+@media (max-width:500px){
+    .stats{
+        padding:30px 12px;
+        margin-bottom:30px;
+    }
+
+    .stats-lead{
+        gap:20px;
+    }
+
+    .stats-content:nth-child(2){
+        padding:20px 0;
+    }
+}
+
+/* ===== Responzivita: VIP ===== */
+
+.vip-card{
+    flex-wrap:wrap;
+}
+
+.vip-title h2{
+    font-size:clamp(1.5rem, 5vw, 3rem);
+}
+
+/* ---------- Tablet (≤ 1100px) ---------- */
+@media (max-width:1100px){
+    .vip-title h2{
+        margin-bottom:50px;
+    }
+
+    .vip-card{
+        gap:40px;
+        margin-bottom:50px;
+    }
+
+    /* menšie zväčšenie prostrednej karty, aby nepretiekla */
+    .vip-content:nth-child(2){
+        transform:scale(1.08);
+    }
+}
+
+/* ---------- Mobil (≤ 900px): karty pod sebou ---------- */
+@media (max-width:900px){
+    .vip-title h2{
+        margin-bottom:30px;
+    }
+
+    .vip-card{
+        flex-direction:column;
+        align-items:center;
+        gap:30px;
+        margin-bottom:40px;
+    }
+
+    .vip-content{
+        flex:0 0 auto;
+        width:100%;
+        max-width:400px;
+    }
+
+    /* zväčšenie by na mobile presahovalo okraje a prekrývalo susedné karty */
+    .vip-content:nth-child(2){
+        transform:none;
+    }
+}
+
+/* ---------- Telefón (≤ 500px) ---------- */
+@media (max-width:500px){
+    .vip-title h2{
+        margin-bottom:25px;
+    }
+
+    .vip-card{
+        gap:25px;
+        margin-bottom:30px;
+    }
+
+    .vip-content{
+        max-width:100%;
+        padding:15px;
+    }
+
+    .vip-content:nth-child(1) h3,
+    .vip-content:nth-child(2) h3,
+    .vip-content:nth-child(3) h3{
+        font-size:20px;
+    }
+
+    .vip-content:nth-child(1) .vip-icon,
+    .vip-content:nth-child(2) .vip-icon,
+    .vip-content:nth-child(3) .vip-icon{
+        font-size:40px;
+    }
+
+    .vip-description{
+        font-size:14px;
+    }
+}
