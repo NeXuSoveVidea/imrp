@@ -204,12 +204,14 @@
                 <button class="filter-btn" data-filter="auta">Auta</button>
                 <button class="filter-btn" data-filter="motorky">Motorky</button>
                 <button class="filter-btn" data-filter="ostatni">Ostatní</button>
+                <button class="filter-btn" data-filter="spz">Vlastní SPZ</button>
+                <button class="filter-btn" data-filter="battlepass">Battle Pass</button>
             </div>
 
             <div class="vip-card">
 
 
-                <div class="vip-content" data-category="auta motorky">
+                <div class="vip-content" data-category="auta motorky spz">
                     <div class="vip-head">
                         <div class="vip-name">
                             <h3 class="vip-meno">DIAMOND VIP</h3>
@@ -217,7 +219,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x auto dle výběru</li>
                                 <li><i class="fa-solid fa-motorcycle"></i> 1x drift auto / motorka</li>
                                 <li><i class="fa-solid fa-id-card-clip"></i> 1x vlastní spz</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
@@ -227,7 +229,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="diamond">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>1000 CZK</h4>
                             <p>40 €</p>
@@ -235,7 +237,7 @@
                     </div>
                 </div>
 
-                <div class="vip-content" data-category="auta">
+                <div class="vip-content" data-category="auta spz">
                     <div class="vip-head">
                         <div class="vip-name">
                             <h3 class="vip-meno">PLATINUM VIP</h3>
@@ -243,7 +245,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x auto dle výběru</li>
                                 <li><i class="fa-solid fa-id-card-clip"></i> 1x vlastní spz</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
@@ -253,7 +255,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="platinum">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>875 CZK</h4>
                             <p>35 €</p>
@@ -269,7 +271,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x auto dle výběru</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -279,7 +281,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="gold">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>750 CZK</h4>
                             <p>30 €</p>
@@ -295,7 +297,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x auto dle výběru</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -305,7 +307,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="silver">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>625 CZK</h4>
                             <p>25 €</p>
@@ -321,7 +323,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x auto dle výběru</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -331,7 +333,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="bronze">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>500 CZK</h4>
                             <p>20 €</p>
@@ -339,7 +341,7 @@
                     </div>
                 </div>
 
-                <div class="vip-content" data-category="auta ostatni">
+                <div class="vip-content" data-category="auta">
                     <div class="vip-head">
                         <div class="vip-name">
                             <h3 class="vip-meno">DRIFT CARS</h3>
@@ -347,7 +349,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x auto dle výběru</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -357,7 +359,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="drift">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>375 CZK</h4>
                             <p>15 €</p>
@@ -373,7 +375,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x motorka podle výběru</li>
+                                <li><i class="fa-solid fa-paw"></i> zvířecí ped slot</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -383,7 +385,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="peds">Zobrazit víc</a>
                         <div class="vip-price">
                             <h4>375 CZK</h4>
                             <p>15 €</p>
@@ -399,7 +401,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x motorka podle výběru</li>
+                                <li><i class="fa-solid fa-person-rifle"></i> +1 slot na postavu</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -409,7 +411,7 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="https://dsc.gg/imrp2" target="_blank">Zakoupit</a>
                         <div class="vip-price">
                             <h4>375 CZK</h4>
                             <p>15 €</p>
@@ -425,7 +427,7 @@
                         </div>
                         <div class="vip-obsah">
                             <ul class="vip-list">
-                                <li><i class="fa-solid fa-car"></i> 1x motorka podle výběru</li>
+                                <li><i class="fa-solid fa-car"></i> 1x motorka dle výběru</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
                                 <li style="color: var(--dark-blue-2);">.</li>
@@ -435,7 +437,33 @@
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Zobrazit</a>
+                        <a href="#" class="show-cars" data-vip="motorcycles">Zobrazit víc</a>
+                        <div class="vip-price">
+                            <h4>250 CZK</h4>
+                            <p>10 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-content" data-category="ostatni battlepass">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">BATTLE PASS</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-ticket"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-ticket"></i> BATTLE PASS premium</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="https://dsc.gg/imrp2" target="_blank">Zakoupit</a>
                         <div class="vip-price">
                             <h4>250 CZK</h4>
                             <p>10 €</p>
@@ -445,7 +473,35 @@
 
             </div>
         </div>
+
     </section>
+
+<div class="cars-modal" id="cars-modal">
+    <div class="cars-modal-content">
+
+        <div class="cars-modal-header">
+            <h2 id="cars-title">VÝBĚR <span>VOZIDEL</span></h2>
+
+            <button class="cars-close" id="cars-close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <p class="cars-description" id="cars-description">
+            Vyber si jednu z dostupných položek.
+        </p>
+
+        <div class="cars-grid" id="cars-grid"></div>
+
+    <div class="cars-modal-footer">
+        <a href="https://dsc.gg/imrp2" target="_blank" rel="noopener">
+            Zakoupit na Discordu
+        </a>
+    </div>
+
+    </div>
+</div>
+
 
     <footer class="footer">
         <div>
@@ -519,17 +575,186 @@
         button.addEventListener("click", () => {
             const filter = button.dataset.filter;
 
-            // aktívne tlačidlo
             filterButtons.forEach(btn => btn.classList.remove("active"));
             button.classList.add("active");
 
-            // zobrazenie / skrytie kariet
             vipCards.forEach(card => {
                 const categories = card.dataset.category.split(" ");
                 const show = filter === "all" || categories.includes(filter);
                 card.classList.toggle("hidden", !show);
             });
         });
+    });
+
+    const carsModal = document.getElementById("cars-modal");
+    const carsClose = document.getElementById("cars-close");
+    const carsGrid = document.getElementById("cars-grid");
+    const carsTitle = document.getElementById("cars-title");
+    const carsDescription = document.getElementById("cars-description");
+
+    // Zoznam vozidiel pre jednotlivé VIP
+    const vipVehicles = {
+        diamond: {
+            title: "DIAMOND VIP",
+            price: "40 € / 1000 CZK",
+            vehicles: [
+                { name: "1. Rhinehart 19X", image: "./img/diamond/1.png" },
+                { name: "2. Jubilee", image: "./img/diamond/2.png" },
+                { name: "3. STRMAN", image: "./img/diamond/3.png" },
+                { name: "4. Sentinel", image: "./img/diamond/4.png" },
+                { name: "5. Pegassi Tempesta FS", image: "./img/diamond/5.png" },
+                { name: "6. F380R", image: "./img/diamond/6.png" },
+                { name: "7. TempTwins", image: "./img/diamond/7.png" },
+                { name: "8. Shogun", image: "./img/diamond/8.png" },
+                { name: "9. Serrano STR", image: "./img/diamond/9.png" }
+            ]
+        },
+
+        platinum: {
+            title: "PLATINUM VIP",
+            price: "35 € / 875 CZK",
+            vehicles: [
+                { name: "1. Comet S2R", image: "./img/platinum/1.png" },
+                { name: "2. Rebla X", image: "./img/platinum/2.png" },
+                { name: "3. Omnis R7", image: "./img/platinum/3.png" },
+                { name: "4. Dubsta Mono", image: "./img/platinum/4.png" },
+                { name: "5. Oracle GTS", image: "./img/platinum/5.png" },
+                { name: "6. Sentinel", image: "./img/platinum/6.png" },
+                { name: "7. Bastion", image: "./img/platinum/7.png" },
+                { name: "8. Emerus", image: "./img/platinum/8.png" },
+                { name: "9. FX7R", image: "./img/platinum/9.png" }
+            ]
+        },
+
+        gold: {
+            title: "GOLD VIP",
+            price: "30 € / 750 CZK",
+            vehicles: [
+                { name: "1. XLS STR", image: "./img/gold/1.png" },
+                { name: "2. Elegy XA19", image: "./img/gold/2.png" },
+                { name: "3. Toros LBWK", image: "./img/gold/3.png" },
+                { name: "4. Kerosene SR6", image: "./img/gold/4.png" },
+                { name: "5. Kaiser", image: "./img/gold/5.png" },
+                { name: "6. FX3ROR", image: "./img/gold/6.png" },
+                { name: "7. Milano", image: "./img/gold/7.png" },
+                { name: "8. Sultan RSX", image: "./img/gold/8.png" }
+            ]
+        },
+
+        silver: {
+            title: "SILVER VIP",
+            price: "25 € / 625 CZK",
+            vehicles: [
+                { name: "1. Harmann", image: "./img/silver/1.png" },
+                { name: "2. Schlagen STR", image: "./img/silver/2.png" },
+                { name: "3. Turismo GT3", image: "./img/silver/3.png" },
+                { name: "4. Argento 2F", image: "./img/silver/4.png" },
+                { name: "5. Cavax", image: "./img/silver/5.png" },
+                { name: "6. Jubilee", image: "./img/silver/6.png" },
+                { name: "7. ZR350", image: "./img/silver/7.png" }
+            ]
+        },
+
+        bronze: {
+            title: "BRONZE VIP",
+            price: "20 € / 500 CZK",
+            vehicles: [
+                { name: "1. Turismo Classic", image: "./img/bronze/1.png" },
+                { name: "2. STXH", image: "./img/bronze/2.png" },
+                { name: "3. Scout GSX", image: "./img/bronze/3.png" },
+                { name: "4. SRSP Back", image: "./img/bronze/4.png" },
+                { name: "5. Echelon", image: "./img/bronze/5.png" },
+                { name: "5. Echelon S", image: "./img/bronze/5_2.png" },
+                { name: "6. Caracara GSX", image: "./img/bronze/6.png" },
+                { name: "7. Obey Laner 4FH", image: "./img/bronze/7.png" }
+            ]
+        },
+
+        drift: {
+            title: "DRIFT CARS",
+            price: "15 € / 372 CZK",
+            vehicles: [
+                { name: "1. Sheavas", image: "./img/drift/1.png" },
+                { name: "2. Sentinel SG3D2", image: "./img/drift/2.png" },
+                { name: "3. Sunrise Drift", image: "./img/drift/3.png" },
+                { name: "4. Oracle XSLE", image: "./img/drift/4.png" },
+                { name: "5. Elegy Race", image: "./img/drift/5.png" },
+                { name: "6. Elegy X", image: "./img/drift/6.png" }
+            ]
+        },
+
+        motorcycles: {
+            title: "MOTORKY",
+            price: "10 € / 250 CZK",
+            vehicles: [
+                { name: "1. Bati 901", image: "./img/motorcycles/1.png" },
+                { name: "2. Stunt Busa", image: "./img/motorcycles/2.png" },
+                { name: "3. BF900", image: "./img/motorcycles/3.png" },
+                { name: "4. MVOLT", image: "./img/motorcycles/4.png" }
+            ]
+        },
+
+        peds: {
+            title: "PEDi",
+            price: "15 € / 372 CZK",
+            vehicles: [
+                { name: "1. Mops (pug)", image: "./img/peds/1.png" },
+                { name: "2. Rotvajler", image: "./img/peds/2.png" },
+                { name: "3. Husky", image: "./img/peds/3.png" },
+                { name: "4. Westy", image: "./img/peds/4.png" },
+                { name: "5. Pudl", image: "./img/peds/5.png" },
+                { name: "6. Retrívr", image: "./img/peds/6.png" },
+                { name: "7. Chop", image: "./img/peds/7.png" },
+                { name: "8. Australský ovčák", image: "./img/peds/8.png" },
+                { name: "9. Bull štěné", image: "./img/peds/10.png" },
+                { name: "10. Bull", image: "./img/peds/9.png" }
+            ]
+        }
+    };
+
+    document.querySelectorAll(".show-cars").forEach(button => {
+        button.addEventListener("click", e => {
+            e.preventDefault();
+
+            const vip = button.dataset.vip;
+            const selectedVIP = vipVehicles[vip];
+
+            if (!selectedVIP) return;
+
+            carsTitle.innerHTML = `${selectedVIP.title} <span class="vip-popup-price">${selectedVIP.price}</span>`;
+            carsGrid.innerHTML = "";
+
+            selectedVIP.vehicles.forEach(vehicle => {
+                carsGrid.innerHTML += `
+                    <div class="car-item">
+                        <img src="${vehicle.image}" alt="${vehicle.name}">
+                        <h3>${vehicle.name}</h3>
+                    </div>
+                `;
+            });
+
+            if (selectedVIP.vehicles.length === 0) {
+                carsGrid.innerHTML = "<p>Zoznam vozidel bude brzy doplněn.</p>";
+            }
+
+            carsModal.classList.add("active");
+            document.body.style.overflow = "hidden";
+        });
+    });
+
+    function closeCarsModal() {
+        carsModal.classList.remove("active");
+        document.body.style.overflow = "";
+    }
+
+    carsClose.addEventListener("click", closeCarsModal);
+
+    carsModal.addEventListener("click", e => {
+        if (e.target === carsModal) closeCarsModal();
+    });
+
+    document.addEventListener("keydown", e => {
+        if (e.key === "Escape") closeCarsModal();
     });
 
 </script>
