@@ -237,7 +237,7 @@ body{
     flex-wrap: wrap;
 }
 
-/* Hamburger tlačidlo - na desktope skryté */
+/* Menu */
 .menu-toggle{
     display: none;
     background: none;
@@ -256,7 +256,7 @@ body{
     color: var(--dark-blue);
 }
 
-/* ===== Responzivita ===== */
+/* Responzivita  */
 
 @media (max-width: 1100px){
     .rules{

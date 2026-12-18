@@ -197,8 +197,122 @@
             <div class="vip-title">
                 <h2>Nejprodávanejší <span>VIP</span> balíčky!</h2>
             </div>
+
+            <div class="vip-filter" id="vip-filter">
+                <button class="filter-btn active" data-filter="all">Vše</button>
+                <button class="filter-btn" data-filter="auta">Auta</button>
+                <button class="filter-btn" data-filter="motorky">Motorky</button>
+                <button class="filter-btn" data-filter="ostatni">Ostatní</button>
+            </div>
+
             <div class="vip-card">
-                <div class="vip-content">
+
+
+                <div class="vip-content" data-category="auta motorky">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">DIAMOND VIP</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-gem"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-motorcycle"></i> 1x drift auto / motorka</li>
+                                <li><i class="fa-solid fa-id-card-clip"></i> 1x vlastní spz</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>1000 CZK</h4>
+                            <p>40 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-content" data-category="auta">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">PLATINUM VIP</h3>
+                            <p class="vip-icon"><i class="fa-brands fa-galactic-senate"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-id-card-clip"></i> 1x vlastní spz</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>875 CZK</h4>
+                            <p>35 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-content" data-category="auta">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">GOLD VIP</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-coins"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>750 CZK</h4>
+                            <p>30 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-content" data-category="auta">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">SILVER VIP</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-magnet"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>625 CZK</h4>
+                            <p>25 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-content" data-category="auta">
                     <div class="vip-head">
                         <div class="vip-name">
                             <h3 class="vip-meno">BRONZE VIP</h3>
@@ -209,20 +323,124 @@
                                 <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
                                 <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
                                 <li><i class="fa-brands fa-discord"></i> role na discordu</li>
-                                <li>.</li>
-                                <li>.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="vip-buy">
-                        <a href="">Mám zájem</a>
+                        <a href="">Zobrazit</a>
                         <div class="vip-price">
                             <h4>500 CZK</h4>
                             <p>20 €</p>
                         </div>
                     </div>
                 </div>
+
+                <div class="vip-content" data-category="auta ostatni">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">DRIFT CARS</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-wind"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x auto podle výběru</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>375 CZK</h4>
+                            <p>15 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-content" data-category="ostatni">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">PED VIP</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-dog"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x motorka podle výběru</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>375 CZK</h4>
+                            <p>15 €</p>
+                        </div>
+                    </div>
+                </div> 
+
+                <div class="vip-content" data-category="ostatni">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">MULTICHAR SLOT</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-person"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x motorka podle výběru</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>375 CZK</h4>
+                            <p>15 €</p>
+                        </div>
+                    </div>
+                </div> 
+
+                <div class="vip-content" data-category="motorky">
+                    <div class="vip-head">
+                        <div class="vip-name">
+                            <h3 class="vip-meno">MOTORBIKE VIP</h3>
+                            <p class="vip-icon"><i class="fa-solid fa-motorcycle"></i></p>
+                        </div>
+                        <div class="vip-obsah">
+                            <ul class="vip-list">
+                                <li><i class="fa-solid fa-car"></i> 1x motorka podle výběru</li>
+                                <li><i class="fa-solid fa-heart"></i> podpora serveru</li>
+                                <li><i class="fa-brands fa-discord"></i> role na discordu</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                                <li style="color: var(--dark-blue-2);">.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="vip-buy">
+                        <a href="">Zobrazit</a>
+                        <div class="vip-price">
+                            <h4>250 CZK</h4>
+                            <p>10 €</p>
+                        </div>
+                    </div>
+                </div>    
 
             </div>
         </div>
@@ -285,12 +503,31 @@
             : '<i class="fa-solid fa-bars"></i>';
     });
 
-    // Po kliknutí na odkaz sa menu zavrie
     navLinks.querySelectorAll("a").forEach(link => {
         link.addEventListener("click", () => {
             navLinks.classList.remove("open");
             menuToggle.setAttribute("aria-expanded", "false");
             menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        });
+    });
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const vipCards = document.querySelectorAll(".vip-content");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            const filter = button.dataset.filter;
+
+            // aktívne tlačidlo
+            filterButtons.forEach(btn => btn.classList.remove("active"));
+            button.classList.add("active");
+
+            // zobrazenie / skrytie kariet
+            vipCards.forEach(card => {
+                const categories = card.dataset.category.split(" ");
+                const show = filter === "all" || categories.includes(filter);
+                card.classList.toggle("hidden", !show);
+            });
         });
     });
 

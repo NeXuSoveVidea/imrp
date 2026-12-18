@@ -513,15 +513,74 @@ a{
     font-size: 3rem;
     color: #ffffff;
     text-align: center;
-    margin-bottom: 88px;
+    margin-bottom: 44px;
 }
 
 .vip-title h2 span{
     color: var(--gold);
 }
 
+.vip-filter{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 88px;
+}
+
+.filter-btn{
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid var(--gold);
+    border-radius: 15px;
+    padding: 8px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.filter-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px var(--gold);
+}
+
+.filter-btn.active{
+    background-color: var(--gold);
+    color: var(--dark-blue);
+    box-shadow: 0px 0px 10px var(--gold);
+}
+
+.vip-content.hidden{
+    display: none;
+}
+
+.vip-content{
+    animation: vipFadeIn 0.35s ease;
+}
+
+@keyframes vipFadeIn{
+    from{ opacity: 0; transform: translateY(15px); }
+    to{ opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width:500px){
+    .vip-filter{
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .filter-btn{
+        padding: 6px 16px;
+        font-size: 14px;
+    }
+}
+
 .vip-card{
     display: flex;
+    justify-content: center;
+    gap: 50px;
     margin-bottom: 88px;
 }
 
@@ -534,12 +593,6 @@ a{
     background-color: var(--dark-blue-2);
 }
 
-.vip-content:nth-child(1){
-    border: 4px solid #d34d00;
-    border-radius: 15px;
-    box-shadow: 0px 0px 10px #d34d00;
-}
-
 .vip-name{
     display: flex;
     flex-direction: row-reverse;
@@ -549,15 +602,6 @@ a{
     font-size: 28px;
     border-bottom: 1px solid rgba(153, 153, 153, 0.1);
     margin-bottom: 40px;
-}
-
-.vip-meno:nth-child(1){
-    color: #d34d00;
-}
-
-.vip-icon{
-    color: #d34d00;
-    font-size: 3rem;
 }
 
 .vip-list{
@@ -607,12 +651,21 @@ a{
     color: #b9b9b9;
 }
 
-.vip-buy a{
+.vip-content:nth-child(1) .vip-meno{
+    color: #00ffff;
+}
+
+.vip-content:nth-child(1) .vip-name .vip-icon{
+    color: #00ffff;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(1) .vip-buy a{
     font-style: none;
     font-weight: 600;
     color: #000000;
-    background-color: #d34d00;
-    box-shadow: 0px 6px 0px rgb(211, 127, 0, 1);
+    background-color: #00ffff;
+    box-shadow: 0px 6px 0px rgb(0, 153, 153);
     text-align: center;
     display: flex;
     justify-content: center;
@@ -623,9 +676,249 @@ a{
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.vip-buy a:hover{
-    box-shadow: 0px 0px 25px rgb(211, 77, 0, 0.9);
+.vip-content:nth-child(1) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px rgb(0, 255, 255, 0.9);
     transform: translateY(-6px);
+}
+
+.vip-content:nth-child(2) .vip-meno{
+    color: #d39000;
+}
+
+.vip-content:nth-child(2) .vip-name .vip-icon{
+    color: #d39000;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(2) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px rgb(211, 144, 0, 0.9);
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(2) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #d39000;
+    box-shadow: 0px 6px 0px rgb(179, 107, 0);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(3) .vip-meno{
+    color: #ffd700;
+}
+
+.vip-content:nth-child(3) .vip-name .vip-icon{
+    color: #ffd700;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(3) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #ffd700;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(3) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #ffd700;
+    box-shadow: 0px 6px 0px rgb(211, 144, 0, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(4) .vip-meno{
+    color: #bebebe;
+}
+
+.vip-content:nth-child(4) .vip-name .vip-icon{
+    color: #bebebe;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(4) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #bebebe;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(4) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #bebebe;
+    box-shadow: 0px 6px 0px rgba(143, 143, 143, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(5) .vip-meno{
+    color: #b35600;
+}
+
+.vip-content:nth-child(5) .vip-name .vip-icon{
+    color: #b35600;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(5) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #b35600;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(5) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #b35600;
+    box-shadow: 0px 6px 0px rgba(143, 57, 0, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(6) .vip-meno{
+    color: #00f829;
+}
+
+.vip-content:nth-child(6) .vip-name .vip-icon{
+    color: #00f829;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(6) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #00f829;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(6) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #00f829;
+    box-shadow: 0px 6px 0px rgba(64, 143, 0, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(7) .vip-meno{
+    color: #ffc935;
+}
+
+.vip-content:nth-child(7) .vip-name .vip-icon{
+    color: #ffc935;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(7) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #ffc935;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(7) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #ffc935;
+    box-shadow: 0px 6px 0px rgba(204, 150, 0, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(8) .vip-meno{
+    color: #35ff9a;
+}
+
+.vip-content:nth-child(8) .vip-name .vip-icon{
+    color: #35ff9a;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(8) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #35ff9a;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(8) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #35ff9a;
+    box-shadow: 0px 6px 0px rgba(42, 133, 0, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vip-content:nth-child(9) .vip-meno{
+    color: #ff3556;
+}
+
+.vip-content:nth-child(9) .vip-name .vip-icon{
+    color: #ff3556;
+    font-size: 3rem;
+}
+
+.vip-content:nth-child(9) .vip-buy a:hover{
+    box-shadow: 0px 0px 25px #ff3556;
+    transform: translateY(-6px);
+}
+
+.vip-content:nth-child(9) .vip-buy a{
+    font-style: none;
+    font-weight: 600;
+    color: #000000;
+    background-color: #ff3556;
+    box-shadow: 0px 6px 0px rgba(133, 0, 0, 0.9);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 /*
@@ -697,11 +990,8 @@ a{
     max-width: 100%;
 }
 
-/* =====================================================
-   RESPONZIVITA – pridaj na ÚPLNÝ KONIEC index.css
-   ===================================================== */
+/* RESPONZIVITA */
 
-/* Základné opravy */
 img{
     max-width:100%;
 }
@@ -737,7 +1027,8 @@ h1,
     height:100%;
 }
 
-/* Hamburger – na desktope skrytý */
+/* Menu */
+
 .menu-toggle{
     display:none;
     background:none;
@@ -1028,8 +1319,6 @@ h1,
 }
 
 /* ===== Responzivita: Stats ===== */
-
-/* Plynule sa meniace písma */
 .stats-content h2{
     font-size:clamp(3rem, 12vw, 100px);
     -webkit-text-stroke:clamp(1.5px, 0.4vw, 3px) #000000;
@@ -1088,7 +1377,6 @@ h1,
         width:100%;
     }
 
-    /* Zvislé čiary sa zmenia na vodorovné */
     .stats-content:nth-child(2){
         border-left:none;
         border-right:none;
@@ -1135,7 +1423,6 @@ h1,
         margin-bottom:50px;
     }
 
-    /* menšie zväčšenie prostrednej karty, aby nepretiekla */
     .vip-content:nth-child(2){
         transform:scale(1.08);
     }
@@ -1160,7 +1447,6 @@ h1,
         max-width:400px;
     }
 
-    /* zväčšenie by na mobile presahovalo okraje a prekrývalo susedné karty */
     .vip-content:nth-child(2){
         transform:none;
     }
@@ -1196,5 +1482,165 @@ h1,
 
     .vip-description{
         font-size:14px;
+    }
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.vip-content:nth-child(2){
+    transform: none !important;
+}
+
+/* ---------- Tablet (≤ 1100px) ---------- */
+@media (max-width:1100px){
+    .vip-filter{
+        margin-bottom: 50px;
+    }
+}
+
+/* ---------- Mobil / malý tablet (≤ 900px) ---------- */
+@media (max-width:900px){
+
+    .vip-filter{
+        gap: 10px;
+        margin-bottom: 40px;
+    }
+
+    .vip-list li[style*="dark-blue-2"]{
+        display: none;
+    }
+
+    .vip-list{
+        margin-bottom: 25px;
+        gap: 16px;
+    }
+
+    .vip-name{
+        margin-bottom: 25px;
+    }
+
+    .card:hover,
+    .server-status:hover,
+    .join-button:hover,
+    .features-button a:hover,
+    .filter-btn:hover{
+        transform: none;
+    }
+
+    .socials a:hover{
+        transform: scale(0.8);
+    }
+}
+
+/* ---------- Telefón (≤ 500px) ---------- */
+@media (max-width:500px){
+    .vip-filter{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .filter-btn{
+        width: 100%;
+        padding: 10px 8px;
+        font-size: 14px;
+        border-radius: 12px;
+    }
+
+    .vip-content{
+        padding: 18px 16px 15px;
+    }
+
+    .vip-name{
+        gap: 12px;
+        margin-bottom: 20px;
+        justify-content: space-between;
+    }
+
+    .vip-meno,
+    .vip-content .vip-meno{
+        font-size: 20px;
+        line-height: 1.2;
+    }
+
+    .vip-content .vip-name .vip-icon{
+        font-size: 2.2rem;
+    }
+
+    .vip-list{
+        gap: 14px;
+        font-size: 14px;
+    }
+
+    .vip-list li{
+        align-items: flex-start;
+    }
+
+    .vip-list li i{
+        margin-top: 4px;
+        flex-shrink: 0;
+    }
+
+    .vip-price h4{
+        font-size: 18px;
+    }
+
+    .vip-price p{
+        font-size: 14px;
+    }
+
+    .vip-content .vip-buy a{
+        width: 120px;
+        height: 38px;
+        font-size: 14px;
+    }
+
+    /* Nadpisy sekcií */
+    .vip-title h2{
+        font-size: 1.5rem;
+    }
+
+    /* Štatistiky */
+    .stats-content h3{
+        font-size: 1.1rem;
+    }
+}
+
+/* ---------- Malé telefóny (≤ 380px) ---------- */
+@media (max-width:380px){
+
+    .vip-meno,
+    .vip-content .vip-meno{
+        font-size: 17px;
+    }
+
+    .vip-content .vip-name .vip-icon{
+        font-size: 1.9rem;
+    }
+
+    .vip-list{
+        font-size: 13px;
+    }
+
+    .vip-content .vip-buy a{
+        width: 105px;
+    }
+
+    .filter-btn{
+        font-size: 13px;
+        padding: 9px 6px;
+    }
+
+    .socials a{
+        width: 50px;
+        height: 50px;
+        font-size: 2.2rem;
+    }
+
+    .logo{
+        font-size: 1.05rem;
     }
 }

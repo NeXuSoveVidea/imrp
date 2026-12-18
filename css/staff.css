@@ -463,9 +463,8 @@ body{
 }
 
 
-/* ===== Responzivita pre tablet a mobily (pridané) ===== */
+/* Responzivita */
 
-/* Obrázky vždy kruhové, nikdy deformované */
 .team-vedeni-content img,
 .team-management-content img,
 .team-staff-head-content img,
@@ -476,12 +475,10 @@ body{
     object-fit: cover;
 }
 
-/* Trial staff musí zalamovať riadky ako ostatné */
 .team-staff-trial {
     flex-wrap: wrap;
 }
 
-/* Hamburger tlačidlo - na desktope skryté */
 .menu-toggle{
     display: none;
     background: none;
@@ -500,7 +497,6 @@ body{
     color: var(--dark-blue);
 }
 
-/* Všetky skupiny kariet sa zalamujú */
 .team-vedeni,
 .team-management,
 .team-staff-head,
@@ -563,7 +559,7 @@ body{
         border-top: 1px solid rgba(255, 215, 0, 0.25);
     }
 
-    /* Nadpis stránky */
+
     .title{
         padding-top: 50px;
         padding-bottom: 50px;
@@ -575,7 +571,6 @@ body{
         text-align: center;
     }
 
-    /* Telo tímu */
     .team-body{
         margin-bottom: 40px;
     }
@@ -637,7 +632,6 @@ body{
         padding: 25px 12px 40px;
     }
 
-    /* Karty na celú šírku, pod sebou */
     .team-vedeni-content,
     .team-management-content,
     .team-staff-head-content,
