@@ -354,8 +354,8 @@ body{
     display: flex;
     justify-content: center;
     flex-direction: row;
-    gap: 10rem;
-    margin-bottom: 88px;
+    gap: 40px 80px;
+    margin-bottom: 40px;
     flex-wrap: wrap;
 }
 
